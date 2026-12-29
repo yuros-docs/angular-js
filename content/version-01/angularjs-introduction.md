@@ -4,7 +4,7 @@ title: "AngularJS Introduction"
 group: "AngularJS"
 sorts: 15
 terms: "programing"
-owner: Sarah Nabila Rmadhanti
+owner: Sarah Nabila Ramadhanti
 description: "Documentation for an introduction to the basics of AngularJS, a JavaScript framework that extends HTML with directives, expressions, modules, and controllers."
 ---
 
