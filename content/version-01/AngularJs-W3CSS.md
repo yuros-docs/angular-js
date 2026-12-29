@@ -3,7 +3,7 @@ date: 2026-12-27T21:13:15+07:00
 title: "AngularJS and W3.CSS"
 group: "AngularJS"
 sorts: 25
-terms: "programing"
+terms: "framework"
 owner: Aisha Kamila
 description: "Documentation on integrating the W3.CSS stylesheet with the AngularJS framework to build interactive user interfaces."
 ---
@@ -238,7 +238,10 @@ Berikut adalah atribut direktif AngularJS, kelas W3.CSS, dan properti `$scope` u
 
 ## Security and Privacy
 - **Validasi Sisi Klien vs. Sisi Server**: Pengecekan menggunakan `$scope.$watch()` dan `$scope.test()` pada contoh AngularJS hanya berfungsi untuk meningkatkan pengalaman pengguna (*User Experience*). Validasi akhir (terutama kecocokan kata sandi dan keamanan input) tetap wajib dilakukan di sisi server (*backend*).
-- **Pengelolaan Data Sensitif**: Jangan menyimpan kata sandi dalam bentuk teks biasa (*plain text*) di dalam variabel `$scope` atau array klien untuk aplikasi produksi. - **Keamanan CDN (*Content Delivery Network*)**: Memuat W3.CSS dan AngularJS melalui CDN eksternal sebaiknya dilengkapi dengan atribut *Subresource Integrity* (SRI) guna mencegah risiko modifikasi skrip oleh pihak ketiga[cite: 11].  ## Technical Summary Integrasi AngularJS dan W3.CSS bekerja dengan memisahkan logika aplikasi dan lapisan presentasi. AngularJS versi `1.6.9` mengelola state aplikasi melalui pola *Model-View-Controller* (MVC) dan melakukan *two-way data binding* lewat siklus `$digest` serta `$scope.$watch()` untuk memantau perubahan pada `passw1`, `passw2`, `fName`, dan `lName`. Sementara itu, W3.CSS v4 menyediakan styling ringan berbasis kelas tanpa ketergantungan JavaScript tambahan sehingga tidak menimbulkan konflik dengan siklus hidup DOM milik AngularJS[cite: 11].
+- **Pengelolaan Data Sensitif**: Jangan menyimpan kata sandi dalam bentuk teks biasa (*plain text*) di dalam variabel `$scope` atau array klien untuk aplikasi produksi. - **Keamanan CDN (*Content Delivery Network*)**: Memuat W3.CSS dan AngularJS melalui CDN eksternal sebaiknya dilengkapi dengan atribut *Subresource Integrity* (SRI) guna mencegah risiko modifikasi skrip oleh pihak ketiga[cite: 11].
+
+## Technical Summary 
+Integrasi AngularJS dan W3.CSS bekerja dengan memisahkan logika aplikasi dan lapisan presentasi. AngularJS versi `1.6.9` mengelola state aplikasi melalui pola *Model-View-Controller* (MVC) dan melakukan *two-way data binding* lewat siklus `$digest` serta `$scope.$watch()` untuk memantau perubahan pada `passw1`, `passw2`, `fName`, dan `lName`. Sementara itu, W3.CSS v4 menyediakan styling ringan berbasis kelas tanpa ketergantungan JavaScript tambahan sehingga tidak menimbulkan konflik dengan siklus hidup DOM milik AngularJS[cite: 11].
 
 ## Spesifications
 - **Framework JavaScript**: AngularJS (`1.6.9` melalui Google Hosted Libraries CDN)
