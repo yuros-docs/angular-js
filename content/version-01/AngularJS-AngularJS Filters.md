@@ -3,7 +3,7 @@ date: 2026-12-25T13:22:00+07:00
 title: "AngularJS Filters"
 group: "AngularJS"
 sorts: 10
-terms: "programing"
+terms: "framework"
 owner: Azmia El Fakhira Averus
 description: "Penjelasan mengenai pengenalan AngularJS serta penggunaan Filters (bawaan, ekspresi, direktif, input pengguna, sorting, dan custom filter) berdasarkan W3Schools."
 ---
@@ -87,9 +87,15 @@ AngularJS adalah framework JavaScript yang ditambahkan ke halaman HTML melalui t
 - Sintaks pemanggilan: `{{ ekspresi | namaFilter }}` dan `ng-repeat="x in list | filter:query"`.
 - Registrasi filter kustom: `module.filter('nama', factoryFn)`.
 
-## Compability
-- Terintegrasi langsung dengan dokumen HTML standar dan modul AngularJS (`angular.module`).
-- Dapat dikombinasikan dengan event seperti `ng-click` untuk pengurutan kolom tabel.
+## Compatibility
+
+| Browser / Platform | Support | Notes |
+| :--- | :---: | :--- |
+| Chrome | Supported | Mendukung HTML standar, `angular.module`, dan `ng-click` untuk pengurutan kolom tabel. |
+| Edge | Supported | Didukung penuh pada Chromium/modern Edge. |
+| Firefox | Supported | Didukung penuh pada versi modern. |
+| Safari | Supported | Didukung penuh pada versi modern. |
+| Opera | Supported | Didukung penuh pada versi modern. |
 
 ## Reference
 - W3Schools. (n.d.). AngularJS filters. W3Schools. [https://www.w3schools.com/angular/angular_filters.asp]
