@@ -112,7 +112,7 @@ Pengurutan dilakukan secara menaik (*ascending*) sedangkan untuk pengurutan menu
 
 Filter ini mengurutkan data yang digunakan untuk tampilan. Pengurutan tersebut tidak berarti data asli di server ikut berubah.
 
-### 6. Menggunakan Filter `uppercase`
+### 6. Filter `uppercase`
 
 Filter `uppercase` mengubah teks yang ditampilkan menjadi huruf kapital.
 
@@ -169,7 +169,7 @@ Baris ganjil pada elemen yang dipilih akan memiliki latar abu-abu. Selector CSS 
 
 ---
 
-## Attributes
+## Attribute
 
 Bagian ini memuat direktif, layanan, filter, dan variabel lokal yang digunakan dalam dokumentasi.
 
@@ -379,7 +379,7 @@ Untuk contoh tabel statis dengan nama dan kode kota, risikonya relatif rendah. R
 
 ---
 
-## Specifications
+## Spesifications
 
 Tidak ada spesifikasi perangkat keras khusus untuk fitur tabel ini. Implementasi memerlukan:
 - Dokumen HTML untuk struktur tabel.
@@ -392,7 +392,7 @@ AngularJS 1.8.3 merupakan rilis terakhir dari lini AngularJS 1.x. Versi pustaka 
 
 ---
 
-## Compatibility
+## Compability
 
 Tabel AngularJS menggabungkan AngularJS dengan teknologi web standar. Kompatibilitas aktual bergantung pada versi AngularJS, browser, serta lingkungan server yang digunakan.
 
