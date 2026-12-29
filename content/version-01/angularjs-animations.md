@@ -3,7 +3,7 @@ date: 2026-12-29T19:38:00+07:00
 title: "AngularJS Animations"
 group: "AngularJS"
 sorts: 1
-terms: "programing"
+terms: "framework"
 owner: Annisa Salsabila
 description: "An introduction to animations in AngularJS using the ngAnimate module, covering directives, animation classes, transitions, and CSS animations, along with examples of their implementation"
 ---  
@@ -44,7 +44,8 @@ Contohnya pada direksi ng-hide saat dijalankan, AngularJS dapat menambahkan kela
 * `ng-hide-remove-active` (elemen sedang ditampilkan)
 
 ## Example
-### Contoh 1
+### Code Snippet 1
+```html
 <body ng-app="ngAnimate">
 Hide the text: <input type="checkbox" ng-model="hideText">
 <p ng-hide="hideText">
@@ -68,8 +69,9 @@ p.ng-hide-remove {
     }
 }
 </style>
-
-### contoh 2
+```
+### Code Snippet 2
+```html
 <body ng-app="ngAnimate">
 Ubah tampilan teks <input type="checkbox" ng-model="changeText">
 <p ng-class="{'highlight' : changeText}">
@@ -84,8 +86,9 @@ Ubah tampilan teks <input type="checkbox" ng-model="changeText">
     transition: all 0.5s ease;
 }
 </style>
-
-### Contoh 3
+```
+### Code Snippet 3
+```html
 <body ng-app="ngAnimate">
 <button ng-click="ubahTeks='css-class'">Perbesar</button>
 <button ng-click="ubahTeks=''">Hapus</button>
@@ -97,16 +100,18 @@ Ubah tampilan teks <input type="checkbox" ng-model="changeText">
     font-size: 30px; transition: font-size 0.5s;
 }
 </style>
-
-### Contoh 4
+```
+### Code Snippet 4
+```html
 <body ng-app="ngAnimate">
 Sembunyikan Tombol <input type="checkbox" ng-model="hideButton">
 <button ng-hide="hideButton">
     Pilih
 </button>
 </body>
-
-### Contoh 5
+```
+### Code Snippet 5
+```html
 <body ng-app="ngAnimate">
 <input
     type="{{showPassword ? 'text' : 'password'}}" 
@@ -116,6 +121,11 @@ Sembunyikan Tombol <input type="checkbox" ng-model="hideButton">
 
 Show the password <p ng-show="showPassword"></p>
 </body>
+```
+## Security and Privacy
+* Dukungan resmi AngularJS telah berakhir sejak Januari 2022, sehingga celah keamanan baru tidak lagi diperbaiki oleh pengembang resminya. Untuk aplikasi baru, gunakan framework yang masih didukung.
+* Jangan menyimpan atau mencatat password di konsol maupun log.
+* Data formulir harus dikirim melalui HTTPS dan divalidasi juga di sisi server.
 
 ## Technical Summary
 ### Menyiapkan AngularJS Animate
@@ -176,5 +186,24 @@ div.ng-hide {
 }
 </style>
 
-## Referensi
+## Spesifications
+| Komponen| Spesifikasi |
+| --- | --- |
+| Komponen	| Spesifikasi |
+| Framework |	AngularJS 1.6.9 (versi yang dipakai pada contoh) |
+| Pustaka tambahan	| angular-animate.js |
+| Nama modul |	ngAnimate |
+| Teknik animasi	| Transisi CSS, animasi CSS, dan animasi JavaScript |
+| Bahasa |	HTML, CSS, JavaScript |
+
+## Compability
+| Teknologi| Kompatibilitas dengan ngAnimate |
+| --- | --- |
+| CSS Transitions | Didukung pada browser modern dan Internet Explorer 10 ke atas |
+| CSS Animations | Didukung pada browser modern dan Internet Explorer 10 ke atas |
+| JavaScript | Didukung melalui module.animation() |
+| Internet Explorer 8 | Hanya sampai AngularJS 1.2 |
+| Angular (versi 2 ke atas)	| Tidak kompatibel langsung, karena memakai sistem animasi yang berbeda |
+
+## Reference
 * W3Schools. (n.d.). AngularJS animations. https://www.w3schools.com/angularjs/angularjs_animations.asp
