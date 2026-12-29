@@ -1,5 +1,5 @@
 ---
-date: 2026-12-25 13:00+07:00
+date: 2026-12-25T13:22:00+07:00
 title: "AngularJS Filters"
 group: "AngularJS"
 sorts: 10
@@ -9,7 +9,7 @@ description: "Penjelasan mengenai pengenalan AngularJS serta penggunaan Filters 
 ---
 
 ## General
-AngularJS adalah framework JavaScript yang ditambahkan ke halaman HTML melalui tag `<script>`, memperluas atribut HTML dengan direktif `ng-*`, dan menghubungkan data ke tampilan dengan ekspresi. Salah satu fitur utamanya adalah **filter**, yang dipakai untuk memformat atau menyaring data menggunakan karakter pipe (`|`) di dalam ekspresi maupun direktif seperti `ng-repeat`. Filter bawaan mencakup `currency`, `date`, `filter`, `json`, `limitTo`, `lowercase`, `number`, `orderBy`, dan `uppercase`, serta mendukung penyaringan berbasis input pengguna, pengurutan tabel interaktif, hingga pembuatan *custom filter* lewat `app.filter()`[cite: 6].
+AngularJS adalah framework JavaScript yang ditambahkan ke halaman HTML melalui tag `<script>`, memperluas atribut HTML dengan direktif `ng-*`, dan menghubungkan data ke tampilan dengan ekspresi. Salah satu fitur utamanya adalah **filter**, yang dipakai untuk memformat atau menyaring data menggunakan karakter pipe (`|`) di dalam ekspresi maupun direktif seperti `ng-repeat`. Filter bawaan mencakup `currency`, `date`, `filter`, `json`, `limitTo`, `lowercase`, `number`, `orderBy`, dan `uppercase`, serta mendukung penyaringan berbasis input pengguna, pengurutan tabel interaktif, hingga pembuatan *custom filter* lewat `app.filter()`.
 
 ## Attribute
 | Atribut / Elemen | Deskripsi |
@@ -75,7 +75,7 @@ AngularJS adalah framework JavaScript yang ditambahkan ke halaman HTML melalui t
 
 ## Security and Privacy
 - Binding data melalui ekspresi dan direktif `ng-bind` membantu memisahkan logika tampilan dari manipulasi DOM langsung, meski input pengguna pada filter tetap perlu divalidasi di sisi aplikasi.
-- Pemformatan seperti `sensorKode` pada contoh di atas hanya bersifat tampilan (*masking* UI) dan bukan pengganti enkripsi atau proteksi data sensitif di *server*[cite: 6].
+- Pemformatan seperti `sensorKode` pada contoh di atas hanya bersifat tampilan (*masking* UI) dan bukan pengganti enkripsi atau proteksi data sensitif di *server*.
 
 ## Technical Summary
 - Operator `|` merangkai ekspresi atau koleksi ke fungsi filter sebelum dirender ke *view*.
@@ -92,4 +92,4 @@ AngularJS adalah framework JavaScript yang ditambahkan ke halaman HTML melalui t
 - Dapat dikombinasikan dengan event seperti `ng-click` untuk pengurutan kolom tabel.
 
 ## Reference
-- W3Schools. (n.d.). AngularJS filters. W3Schools. https://www.w3schools.com/angular/angular_filters.asp
+- W3Schools. (n.d.). AngularJS filters. W3Schools. [https://www.w3schools.com/angular/angular_filters.asp]
