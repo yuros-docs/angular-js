@@ -6,10 +6,13 @@ sorts: 1
 terms: "programing"
 owner: Fathimah Al Zahra
 description: "Penjelasan membuat dropdown di AngularJS beserta contohnya."
+
 ---
+
 ## General
 Di AngularJS, daftar dropdown bisa dibuat dari data array atau object, umumnya memakai directive `ng-options`.
 Dropdown juga bisa dibuat dengan `ng-repeat`. Dengan `ng-repeat` dan `value`, nilai yang dipilih berupa teks, sedangkan untuk object dipakai `ng-value`. Dengan `ng-options`, nilai terpilih bisa langsung berupa object. Jika sumber datanya object, penulisannya memakai `(x, y)`, dengan x sebagai key dan y sebagai value.
+
 ## Attribute
 | Bagian | Keterangan |
 | --- | --- |
@@ -18,7 +21,9 @@ Dropdown juga bisa dibuat dengan `ng-repeat`. Dengan `ng-repeat` dan `value`, ni
 | `ng-model` | menyimpan nilai yang dipilih |
 | `ng-options` | membuat pilihan dari array atau object |
 | `ng-repeat` | mengulang elemen untuk setiap data |
+
 ## Example
+
 ###  code 1
 Pilih Kota
 ```html
@@ -42,11 +47,14 @@ Pilih Kota
 </html>
 ```
 Output (di bawah dropdown):
+
 ```
 Kota tujuan: Jakarta
+
 ```
 ###  code 2
 Ukuran Baju dengan ng-repeat
+
 ```html
 <!DOCTYPE html>
 <html>
@@ -70,11 +78,15 @@ Ukuran Baju dengan ng-repeat
 </html>
 ```
 Output (di bawah dropdown):
+
 ```
 Ukuran: M
+
 ```
+
 ###  code 3
 Menu Kantin
+
 ```html
 <!DOCTYPE html>
 <html>
@@ -101,9 +113,12 @@ Menu Kantin
 Output (di bawah dropdown):
 ```
 Nasi goreng harganya Rp15000
+
 ```
+
 ###  code 4
 Kode Jurusan
+
 ```html
 <!DOCTYPE html>
 <html>
