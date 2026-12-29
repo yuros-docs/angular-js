@@ -1,9 +1,9 @@
 ---
-date: 2026-12-25 10:00:00+07:00
+date: 2026-12-25T10:00:00+07:00
 title: "AngularJS Services"
 group: "AngularJS"
 sorts: 21
-terms: "Programing"
+terms: "Framework"
 owner: "Labib Agus Priambodo"
 description: "Guide to using built-in and custom services in AngularJS, including dependency injection, $location, $http, $timeout, $interval, and filter integration."
 ---
