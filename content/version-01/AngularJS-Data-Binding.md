@@ -1,5 +1,5 @@
 ---
-date: 2026-12-27
+date: 2026-12-27 15:40:00 +0700
 tittle: "AngularJS Data Binding"
 group: "AngularJS"
 sorts: 5
