@@ -1,10 +1,10 @@
 ---
-date: 2026-12-24T09:00:00+07:00
+date: 2026-12-29T09:00:00+07:00
 title: "AngularJS DOM"
 group: "ANGULARJS"
 sorts: 7
 terms: "programming"
-owner: Bella Safana Azzahra
+owner: "Bella Safana Azzahra"
 description: "An introduction to AngularJS DOM directives for controlling HTML element attributes, visibility, and interactive behavior."
 ---
 
