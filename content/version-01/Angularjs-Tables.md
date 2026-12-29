@@ -1,5 +1,5 @@
 ---
-date: 2026-12-29T20:17:00+07:00
+date: 2026-12-29T21:44:00+07:00
 title: "AngularJS Tables: Menampilkan dan Mengolah Data Tabel"
 group: "JavaScript Framework"
 sorts: 1
