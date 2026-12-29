@@ -1,9 +1,9 @@
 ---
-date: 2026-12-28T18:07:00+07:00
+date: 2026-12-29T07:26:00+07:00
 title: "AngularJS Application"
 group: "AngularJS Tutorial"
 sorts: 3
-terms: "programing"
+terms: "programming"
 owner: Safarah Nadia Shifa
 description: "An introduction to building basic AngularJS applications using modules, controllers, $scope, and two-way data binding."
 ---
