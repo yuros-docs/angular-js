@@ -1,5 +1,5 @@
 ---
-date: 2026-12-29 
+date: 2026-12-29T19:38:00+07:00
 title: "AngularJS Animations"
 group: "AngularJS"
 sorts: 1
