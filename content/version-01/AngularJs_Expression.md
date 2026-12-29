@@ -3,7 +3,7 @@ date: 2026-12-25T16:50:00+07:00
 title: "AngularJS Expressions"
 group: "AngularJS"
 sorts: 9
-terms: "programing"
+terms: "framework"
 owner: Rio Surya Saputra
 description: "Ekspresi pada AngularJS"
 ---
