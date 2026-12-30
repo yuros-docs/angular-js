@@ -1,9 +1,9 @@
 ---
-date: 2026-12-29 07:16:00 +0700
+date: 2026-12-29T07:16:00+07:00
 title: AngularJS SQL
 group: AngularJS 
 sorts: 22
-terms: programing
+terms: framework
 owner: Salma Talitha Hidayat
 description: Displaying data from a database in AngularJS in JSON format
 ---
