@@ -2,7 +2,7 @@
 date: 2026-12-29T09:00:00+07:00
 title: "AngularJS Directives"
 group: "AngularJS"
-sorts: 1
+sorts: 6
 terms: "programing"
 owner: Mutiara Rengganis
 description: "Penjelasan directive pada AngularJS beserta contoh kode dan outputnya"
