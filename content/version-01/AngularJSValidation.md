@@ -2,9 +2,9 @@
 date: 2026-12-28T09:00:00+07:00
 title: "AngularJS Form Validation"
 group: "angularjs"
-sorts: 1
-terms: "programing"
-owner: Nayla Farah Nursetyowati 
+sorts: 24
+terms: "framework"
+owner: "nayla-farah-nursetyowati" 
 description: "Penjelasan dan contoh validasi form pada AngularJS"
 ---
 
@@ -29,7 +29,7 @@ AngularJS menyediakan validasi form di sisi klien. Framework ini memantau status
 
 Semua contoh dijalankan dengan AngularJS 1.8.3 di Node.js memakai jsdom (browser simulasi). Pengetikan dan perpindahan fokus disimulasikan oleh skrip penguji, lalu hasilnya dicatat sebagai output.
 
-###  code snipet 1
+### code snippet 1
 
 **Validasi `required`**
  atribut `required` mewajibkan input diisi. Status validnya dapat dibaca lewat `$valid`.
@@ -60,7 +60,7 @@ Diisi "Budi"  -> true
 Dikosongkan   -> false
 ```
 
-###  code snipet 2
+### code snippet 2
 
 **Validasi e-mail**
 
@@ -92,7 +92,7 @@ Output (hasil interaksi):
 "budi@contoh.com" -> true
 ```
 
-###  code snipet 3
+### code snippet 3
 
 **Status form dan input, serta pesan kesalahan**
 
@@ -125,7 +125,7 @@ Ditinggalkan kosong: touched=true, dirty=false, valid=false | pesan: The name is
 Diisi "Sari": touched=true, dirty=true, valid=true | pesan: (tersembunyi)
 ```
 
-###  code snipet 4
+### code snippet 4
 
 **Class CSS otomatis**
 
@@ -159,7 +159,7 @@ Awal: class="ng-pristine ng-untouched ng-empty ng-invalid ng-invalid-required" w
 Diisi: class="ng-untouched ng-not-empty ng-dirty ng-valid-parse ng-valid ng-valid-required" warna=rgb(144, 238, 144)
 ```
 
-###  code snipet 5
+### code snippet 5
 
 **Validasi kustom dengan directive**
 
