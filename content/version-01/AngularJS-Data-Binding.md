@@ -1,6 +1,6 @@
 ---
-date: 2026-12-27 15:40:00 +0700
-tittle: "AngularJS Data Binding"
+date: 2026-12-27T15:40:00+07:00
+title: "AngularJS Data Binding"
 group: "AngularJS"
 sorts: 5
 terms: "programing"
@@ -185,10 +185,10 @@ Bagian security and privacy tidak disertakan dalam halaman AngularJS Data Bindin
 ## Technical Summary
 Bagian Technical Summary tidak disertakan karena dalam halaman tidak tersedia.
 
-## Specification
+## Spesifications
 Bagian Specification tidak disertakan karena pada halaman tidak tersedia.
 
-## Compatibility
+## Compability
 Bagian Compatibility tidak disertakan karena pada halaman tidak tersedia.
 
 ## Reference
