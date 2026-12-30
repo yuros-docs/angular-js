@@ -1,5 +1,5 @@
 ---
-date: 2026-12-24T09:00:00+7:00
+date: 2026-12-24T09:00:00+07:00
 title: Angular Router Advanced
 group: Angular
 sorts: 5
