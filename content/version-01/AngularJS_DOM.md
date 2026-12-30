@@ -4,7 +4,8 @@ title: "AngularJS DOM"
 group: "ANGULARJS"
 sorts: 7
 terms: "programming"
-owner: "Bella Safana Azzahra"
+owner: 
+- "Bella Safana Azzahra"
 description: "An introduction to AngularJS DOM directives for controlling HTML element attributes, visibility, and interactive behavior."
 ---
 
