@@ -3,8 +3,8 @@ date: 2026-12-24T09:00:00+07:00
 title: "AngularJS Forms"
 group: "AngularJS"
 sorts: 11
-terms: "programing"
-owner: your name
+terms: "framework"
+owner: Insan Muliananda Hafiizh
 description: "Guide to AngularJS forms covering data-binding and validation for input controls using ng-model, ng-show, ng-click, and novalidate."
 ---
 
@@ -13,7 +13,7 @@ description: "Guide to AngularJS forms covering data-binding and validation for 
 ## General
 Formulir (*forms*) di AngularJS menyediakan *data-binding* serta validasi untuk kontrol input HTML (seperti `input`, `select`, `button`, dan `textarea`). Dengan direktif `ng-model`, nilai pada elemen input terhubung langsung ke properti di aplikasi dan *controller* AngularJS.
 
-## Attributes
+## Attribute
 | Direktif / Atribut | Pengertian |
 |---|---|
 | `ng-model` | Menghubungkan nilai kontrol input (*input*, *checkbox*, *radio*, *select*) ke properti/objek pada aplikasi atau *scope* |
@@ -23,7 +23,7 @@ Formulir (*forms*) di AngularJS menyediakan *data-binding* serta validasi untuk 
 | `ng-click` | Menjalankan fungsi atau ekspresi tertentu saat elemen (seperti tombol) diklik |
 | `novalidate` | Atribut HTML5 untuk menonaktifkan validasi bawaan peramban agar divalidasi oleh AngularJS |
 
-## Examples
+## Example
 
 ### Data-Binding
 Kontrol input terhubung ke aplikasi menggunakan direktif `ng-model` sehingga nilai input dapat diakses di *controller* maupun ditampilkan langsung di tampilan HTML.
@@ -532,11 +532,13 @@ Tidak ada dampak langsung terhadap keamanan atau privasi pada contoh dasar ini. 
 ## Technical Summary
 AngularJS menyinkronkan data antara elemen DOM dan *scope* melalui *two-way data binding* serta *digest cycle*. Pada contoh formulir, `angular.copy()` digunakan agar perubahan pada data form tidak langsung mengubah data awal (`master`) sebelum direset.
 
-## Specifications
+## Spesifications
 Fitur kontrol formulir, *two-way data binding* (`ng-model`), dan direktif *event* (`ng-show`, `ng-click`) pada *framework* JavaScript AngularJS.
 
-## Compatibility
-Kompatibel dengan peramban web modern yang mendukung JavaScript ES5 dan pustaka AngularJS 1.x; atribut `novalidate` mengikuti standar HTML5.
+## Compability
+| Lingkungan / Pustaka | Status Kompatibilitas |
+|---|---|
+| Peramban Web Modern (JavaScript ES5) & AngularJS 1.x | Kompatibel; atribut `novalidate` mengikuti standar HTML5 |
 
-## References
+## Reference
 W3Schools AngularJS Forms: https://www.w3schools.com/angularjs/angularjs_forms.asp
